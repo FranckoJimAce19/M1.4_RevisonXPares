@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gestión de Revisión - Editor</title>
+    <link rel="manifest" href="manifest.json" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Gestión de Revisión por Pares</h1>
+      <p>Panel del Editor - Estado de Artículos</p>
+    </header>
+
+    <main id="app">
+      <section class="controls">
+        <button id="resetData">Reiniciar Datos de Prueba</button>
+      </section>
+
+      <section class="article-list-container">
+        <h2>Lista de Artículos</h2>
+        <div id="articleList" class="article-list">
+          <!-- Los artículos se cargarán aquí dinámicamente -->
+          <p class="loading">Cargando artículos...</p>
+        </div>
+      </section>
+    </main>
+
+    <!-- Modal Simple para Asignar Revisores (Opcional para este incremento) -->
+    <div id="modal" class="modal hidden">
+      <div class="modal-content">
+        <h3 id="modalTitle">Acción</h3>
+        <div id="modalBody"></div>
+        <div class="modal-actions">
+          <button id="closeModal">Cerrar</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/app.js"></script>
+  </body>
+</html>

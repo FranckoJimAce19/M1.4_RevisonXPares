@@ -1,0 +1,161 @@
+:root {
+  --primary: #2c3e50;
+  --bg: #f4f7f6;
+  --white: #ffffff;
+  --text: #333;
+  --border: #ddd;
+
+  /* Estados */
+  --status-enviado: #3498db; /* Azul sin asignar*/
+  --status-asignado: #f1c40f; /* Amarillo asignado*/
+  --status-revision: #e67e22; /* Naranja en revision*/
+  --status-completado: #27ae60; /* Verde comentarios disponibles*/
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  margin: 0;
+  padding: 20px;
+  line-height: 1.6;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 30px;
+  border-bottom: 2px solid var(--primary);
+  padding-bottom: 10px;
+}
+
+h1 {
+  margin: 0;
+  color: var(--primary);
+}
+
+.controls {
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+button {
+  padding: 8px 16px;
+  cursor: pointer;
+  background-color: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 4px;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+.article-list {
+  display: grid;
+  gap: 15px;
+}
+
+.article-card {
+  background: var(--white);
+  padding: 15px;
+  border-radius: 8px;
+  border-left: 8px solid var(--border);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Colores de estado por clase */
+.card-enviado {
+  border-left-color: var(--status-enviado);
+}
+.card-asignado {
+  border-left-color: var(--status-asignado);
+}
+.card-revision {
+  border-left-color: var(--status-revision);
+}
+.card-completado {
+  border-left-color: var(--status-completado);
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 10px;
+}
+
+.article-id {
+  font-size: 0.8em;
+  color: #777;
+  font-weight: bold;
+}
+
+.status-badge {
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.badge-enviado {
+  background: var(--status-enviado);
+  color: white;
+}
+.badge-asignado {
+  background: var(--status-asignado);
+  color: black;
+}
+.badge-revision {
+  background: var(--status-revision);
+  color: white;
+}
+.badge-completado {
+  background: var(--status-completado);
+  color: white;
+}
+
+.article-title {
+  margin: 0 0 10px 0;
+  font-size: 1.2em;
+}
+
+.article-info {
+  font-size: 0.9em;
+  margin-bottom: 15px;
+}
+
+.article-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.btn-small {
+  padding: 5px 10px;
+  font-size: 0.85em;
+}
+
+/* Modal Simple */
+.hidden {
+  display: none !important;
+}
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.modal-content {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  max-width: 400px;
+  width: 90%;
+}
